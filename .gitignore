@@ -1,0 +1,9 @@
+# Ignore compiled executables and binaries
+*.exe
+*.o
+*.out
+BankSystem
+
+# Ignore local build or debug directories
+build/
+.vscode/
